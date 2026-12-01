@@ -1,0 +1,6 @@
+{
+  "name": "LA SOLUCIÓN — Sistema de Facturación",
+  "description": "Sistema profesional de facturación offline-first para Talleres y Repuestos La Solución.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
